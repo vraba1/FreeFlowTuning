@@ -1,0 +1,55 @@
+
+/* SEZNAM DEJAVNOSTI */
+
+.seznam {
+    background-color: #f5f5f5;
+    padding: 24px 24px 24px 45px;
+    border-radius: 8px;
+    border-left: 5px solid #e63946;
+}
+
+    .seznam li {
+        margin-bottom: 12px;
+        padding-left: 5px;
+    }
+
+        .seznam li::marker {
+            color: #e63946;
+        }
+
+/* AVTOMOBILSKI PROJEKT */
+
+.projekt {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: center;
+    margin-top: 24px;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.projekt-besedilo {
+    min-width: 0;
+}
+
+.projekt-slika {
+    width: 100%;
+}
+
+    .projekt-slika img {
+        width: 100%;
+        max-width: 500px;
+        border-radius: 8px;
+        margin: 0 auto;
+    }
+
+/* ODZIVNOST */
+
+@media (min-width: 768px) {
+
+    .projekt {
+        grid-template-columns: 1fr 1fr;
+    }
+}

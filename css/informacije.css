@@ -1,0 +1,70 @@
+
+/* TABELA */
+
+.tabela-pomik {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+
+.tabela-podrocij {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+    .tabela-podrocij caption {
+        font-weight: bold;
+        font-size: 18px;
+        padding: 12px;
+        color: #171717;
+    }
+
+    .tabela-podrocij th {
+        background-color: #171717;
+        color: #ffffff;
+        text-align: left;
+        padding: 14px;
+    }
+
+    .tabela-podrocij td {
+        padding: 14px;
+        border-bottom: 1px solid #dddddd;
+    }
+
+    .tabela-podrocij tbody tr:nth-child(even) {
+        background-color: #f2f2f2;
+    }
+
+    .tabela-podrocij tbody tr:hover {
+        background-color: #ffe5e7;
+    }
+
+    /* PRVA CELICA VRSTICE */
+
+    .tabela-podrocij tbody th[scope="row"] {
+        background-color: #e63946;
+        color: #ffffff;
+        text-align: left;
+        padding: 14px;
+    }
+
+/* DRUZABNA OMREZJA */
+
+.druzabna-omrezja {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #e63946;
+}
+
+/* ODZIVNOST */
+
+@media (min-width: 768px) {
+
+    .tabela-podrocij {
+        min-width: 100%;
+    }
+}

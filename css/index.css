@@ -1,0 +1,65 @@
+
+/* UVODNO OBMOÈJE */
+
+.uvod {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    border-top: 5px solid #e63946;
+}
+
+.uvod-besedilo h2 {
+    font-size: 28px;
+}
+
+.uvod-besedilo p {
+    font-size: 17px;
+}
+
+.uvod-slika {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+    .uvod-slika img {
+        width: 100%;
+        border-radius: 8px;
+    }
+
+/* VSEBINSKI SKLOPI */
+
+.povezave {
+    background-color: #292929;
+    color: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+    margin-top: 24px;
+}
+
+    .povezave h2 {
+        color: #ffffff;
+    }
+
+    .povezave a {
+        color: #ffffff;
+    }
+
+/* ODZIVNOST */
+
+@media (min-width: 768px) {
+
+    .uvod {
+        grid-template-columns: 1.3fr 1fr;
+        padding: 32px;
+    }
+
+    .uvod-slika {
+        max-width: 350px;
+    }
+}

@@ -1,0 +1,7 @@
+Freeflow Tuning – šolski HTML projekt
+
+1. Razširi ZIP.
+2. V mapo slike dodaj dovoljeni fotografiji in ju poimenuj projekt-1.jpg ter projekt-2.jpg.
+3. Odpri index.html v brskalniku.
+4. Pred oddajo preveri podatke in dodaj preverjene povezave do družbenih omrežij.
+5. Obrazec ne pošilja sporočil, ker ni povezan s strežnikom.

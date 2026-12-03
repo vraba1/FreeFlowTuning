@@ -1,0 +1,102 @@
+
+/* KONTAKTNA OBMOÈJA */
+
+.druzabna-omrezja {
+    background-color: #f5f5f5;
+    padding: 24px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    border-left: 5px solid #e63946;
+}
+
+    .druzabna-omrezja a {
+        font-weight: bold;
+    }
+
+/* KONTAKTNI OBRAZEC */
+
+.kontaktni-obrazec {
+    background-color: #f5f5f5;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+    .kontaktni-obrazec fieldset {
+        border: 1px solid #cccccc;
+        border-radius: 6px;
+        padding: 20px;
+    }
+
+    .kontaktni-obrazec legend {
+        font-weight: bold;
+        color: #e63946;
+        padding: 0 8px;
+    }
+
+/* POSAMEZNA POLJA */
+
+.polje {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+    .polje label {
+        font-weight: bold;
+    }
+
+    .polje input,
+    .polje select,
+    .polje textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #aaaaaa;
+        border-radius: 5px;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        background-color: #ffffff;
+        color: #222222;
+    }
+
+    .polje textarea {
+        resize: vertical;
+    }
+
+/* GUMB ZA POŠILJANJE */
+
+.kontaktni-obrazec button {
+    background-color: #e63946;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 13px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .kontaktni-obrazec button:hover {
+        background-color: #171717;
+    }
+
+/* OPOMBA */
+
+.opomba {
+    font-size: 14px;
+    color: #666666;
+    margin-top: 16px;
+}
+
+/* ODZIVNOST */
+
+@media (min-width: 768px) {
+
+    .kontaktni-obrazec {
+        padding: 32px;
+    }
+
+        .kontaktni-obrazec fieldset {
+            padding: 28px;
+        }
+}

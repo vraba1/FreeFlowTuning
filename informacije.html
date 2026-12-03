@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Osnovne informacije o Freeflow Tuning.">
+    <title>Freeflow Tuning | Informacije</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/informacije.css">
+</head>
+
+<body>
+
+    <header class="glava">
+        <h1>FREEFLOW TUNING</h1>
+        <p class="podnaslov">Dva prijatelja. Ena strast. Avtomobili.</p>
+    </header>
+
+    <nav class="navigacija">
+        <ul>
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="dejavnost.html">Naša dejavnost</a></li>
+            <li><a href="informacije.html" aria-current="page">Informacije</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="vsebina">
+            <h2>Osnovni podatki</h2>
+
+            <p>
+                Freeflow Tuning je projekt dveh prijateljev, ki ju povezuje
+                zanimanje za starejše avtomobile in avtomobilske predelave.
+            </p>
+
+            <p>
+                Najina glavna področja zanimanja so avtomobilska mehanika,
+                popravila in izboljšave vozil.
+            </p>
+        </section>
+
+        <section class="vsebina">
+            <h2>S čim se ukvarjava?</h2>
+
+            <div class="tabela-pomik">
+                <table class="tabela-podrocij">
+                    <caption>Pregled najinih področij zanimanja</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Področje</th>
+                            <th scope="col">Opis</th>
+                            <th scope="col">Trenutno stanje</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">Avtomobilska mehanika</th>
+                            <td>Popravila in vzdrževanje avtomobilov.</td>
+                            <td>Aktivno zanimanje</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Predelave</th>
+                            <td>Izboljšave videza in zmogljivosti vozil.</td>
+                            <td>Aktivno zanimanje</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Starejši avtomobili</th>
+                            <td>Obnova in ohranjanje starejših vozil.</td>
+                            <td>Aktivno zanimanje</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Srečanja in dogodki</th>
+                            <td>Spremljanje avtomobilskih dogodkov.</td>
+                            <td>Ne organizirava dogodkov</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="vsebina">
+            <h2>Lokacija in termini</h2>
+
+            <p>
+                Z avtomobili se ukvarjava v prostem času.
+                Nimava uradnih odpiralnih časov ali poslovalnice.
+            </p>
+        </section>
+
+        <section class="vsebina">
+            <h2>Kako stopiti v stik z nama?</h2>
+
+            <div class="druzabna-omrezja">
+                <p>
+                    Najdeš naju lahko na družbenih omrežjih:
+                </p>
+
+                <p>
+                    <a href="https://www.instagram.com/freeflow_tuning/" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                </p>
+
+                <p>
+                    <a href="https://www.facebook.com/profile.php?id=61554891731964" target="_blank" rel="noopener noreferrer">
+                        Facebook
+                    </a>
+                </p>
+
+                <p>
+                    <a href="kontakt.html">Kontaktna stran</a>
+                </p>
+            </div>
+        </section>
+
+        <section class="vsebina">
+            <h2>Kalkulator porabe goriva</h2>
+
+            <p>
+                Izračunaj povprečno porabo goriva svojega avtomobila.
+            </p>
+
+            <div class="kalkulator">
+
+                <div class="polje">
+                    <label for="gorivo">Porabljeno gorivo v litrih:</label>
+                    <input type="number" id="gorivo" min="0.1" step="0.1" placeholder="Npr. 40">
+                </div>
+
+                <div class="polje">
+                    <label for="kilometri">Prevoženi kilometri:</label>
+                    <input type="number" id="kilometri" min="1" step="1" placeholder="Npr. 500">
+                </div>
+
+                <button type="button" id="izracunaj">
+                    Izračunaj porabo
+                </button>
+
+                <p id="rezultat" aria-live="polite">
+                    Rezultat se bo prikazal tukaj.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="noga">
+        <p>Freeflow Tuning | Dva prijatelja. Ena strast. Avtomobili.</p>
+    </footer>
+
+    <script src="js/informacije.js"></script>
+</body>
+</html>

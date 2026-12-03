@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontaktiraj Freeflow Tuning.">
+    <title>Freeflow Tuning | Kontakt</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kontakt.css">
+</head>
+
+<body>
+
+    <header class="glava">
+        <h1>FREEFLOW TUNING</h1>
+        <p class="podnaslov">Dva prijatelja. Ena strast. Avtomobili.</p>
+    </header>
+
+    <nav class="navigacija">
+        <ul>
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="dejavnost.html">Naša dejavnost</a></li>
+            <li><a href="informacije.html">Informacije</a></li>
+            <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="vsebina">
+            <h2>Kje naju lahko najdeš?</h2>
+
+            <p>
+                Najdeš naju lahko na družbenih omrežjih Instagram in Facebook.
+                Tam lahko spremljaš najine avtomobilske projekte.
+            </p>
+
+            <div class="druzabna-omrezja">
+                <p>
+                    <a href="https://www.instagram.com/freeflow_tuning/" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                </p>
+
+                <p>
+                    <a href="https://www.facebook.com/profile.php?id=61554891731964" target="_blank" rel="noopener noreferrer">
+                        Facebook
+                    </a>
+                </p>
+            </div>
+        </section>
+
+        <section class="vsebina">
+            <h2>Pošlji nama sporočilo</h2>
+
+            <form class="kontaktni-obrazec" action="#" method="post">
+
+                <fieldset>
+                    <legend>Kontaktni obrazec</legend>
+
+                    <div class="polje">
+                        <label for="ime">Ime:</label>
+                        <input type="text" id="ime" name="ime"
+                               autocomplete="name" minlength="2"
+                               maxlength="100" required>
+                    </div>
+
+                    <div class="polje">
+                        <label for="email">E-pošta:</label>
+                        <input type="email" id="email" name="email"
+                               autocomplete="email" maxlength="254" required>
+                    </div>
+
+                    <div class="polje">
+                        <label for="razlog">Razlog sporočila:</label>
+
+                        <select id="razlog" name="razlog" required>
+                            <option value="">Izberi razlog</option>
+                            <option value="splošno">Splošno vprašanje</option>
+                            <option value="avtomobili">Avtomobili</option>
+                            <option value="predelave">Predelave</option>
+                            <option value="drugo">Drugo</option>
+                        </select>
+                    </div>
+
+                    <div class="polje">
+                        <label for="sporocilo">Sporočilo:</label>
+
+                        <textarea id="sporocilo" name="sporocilo"
+                                  rows="6" minlength="10"
+                                  maxlength="2000" required></textarea>
+                    </div>
+
+                    <button type="submit">Pošlji sporočilo</button>
+
+                    <p class="opomba">
+                        Obrazec je predstavitveni in trenutno ni povezan
+                        s strežniškim sistemom za pošiljanje sporočil.
+                    </p>
+
+                </fieldset>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="noga">
+        <p>Freeflow Tuning | Dva prijatelja. Ena strast. Avtomobili.</p>
+    </footer>
+
+</body>
+</html>

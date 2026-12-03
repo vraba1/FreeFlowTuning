@@ -1,0 +1,227 @@
+
+/* OSNOVNE NASTAVITVE */
+
+:root {
+    --primarna-barva: #171717;
+    --sekundarna-barva: #292929;
+    --poudarjena-barva: #e63946;
+    --ozadje: #f2f2f2;
+    --bela: #ffffff;
+    --besedilo: #222222;
+    --razmik-majhen: 8px;
+    --razmik-srednji: 16px;
+    --razmik-velik: 24px;
+    --razmik-zelo-velik: 32px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* CELOTNA STRAN */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--ozadje);
+    color: var(--besedilo);
+    line-height: 1.6;
+}
+
+/* GLAVA */
+
+.glava {
+    background-color: var(--primarna-barva);
+    color: var(--bela);
+    text-align: center;
+    padding: var(--razmik-zelo-velik) var(--razmik-srednji);
+}
+
+    .glava h1 {
+        margin: 0;
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+.podnaslov {
+    margin-top: var(--razmik-majhen);
+    color: #dddddd;
+}
+
+/* NAVIGACIJA */
+
+.navigacija {
+    background-color: var(--sekundarna-barva);
+    padding: var(--razmik-srednji);
+}
+
+    .navigacija ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--razmik-majhen);
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navigacija a {
+        display: block;
+        color: var(--bela);
+        text-decoration: none;
+        padding: var(--razmik-majhen) var(--razmik-srednji);
+        border-radius: 5px;
+        transition: background-color 0.2s;
+    }
+
+        .navigacija a:hover,
+        .navigacija a:focus-visible {
+            background-color: var(--poudarjena-barva);
+        }
+
+/* GLAVNA VSEBINA */
+
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: var(--razmik-srednji);
+}
+
+.vsebina {
+    background-color: var(--bela);
+    padding: var(--razmik-velik);
+    margin-bottom: var(--razmik-velik);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: var(--poudarjena-barva);
+    margin-top: 0;
+    margin-bottom: var(--razmik-srednji);
+}
+
+h3 {
+    color: var(--primarna-barva);
+}
+
+p {
+    margin-bottom: var(--razmik-srednji);
+}
+
+/* SLIKE */
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    text-align: center;
+    color: #666666;
+    font-size: 14px;
+    margin-top: var(--razmik-majhen);
+}
+
+/* POVEZAVE */
+
+a {
+    color: #c82333;
+}
+
+    a:hover {
+        color: var(--primarna-barva);
+    }
+
+/* GUMB */
+
+.gumb {
+    display: inline-block;
+    background-color: var(--poudarjena-barva);
+    color: var(--bela);
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+    .gumb:hover {
+        background-color: var(--primarna-barva);
+        color: var(--bela);
+    }
+
+/* VSEBINSKE KARTICE */
+
+.kartice {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--razmik-velik);
+}
+
+.kartica {
+    background-color: #f7f7f7;
+    padding: var(--razmik-velik);
+    border-left: 4px solid var(--poudarjena-barva);
+    border-radius: 5px;
+}
+
+/* NOGA */
+
+.noga {
+    background-color: var(--primarna-barva);
+    color: var(--bela);
+    text-align: center;
+    padding: var(--razmik-velik) var(--razmik-srednji);
+    margin-top: var(--razmik-zelo-velik);
+}
+
+    .noga a {
+        color: var(--bela);
+    }
+
+/* DOSTOPNOST - FOKUS */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--poudarjena-barva);
+    outline-offset: 3px;
+}
+
+/* TABLICA IN VEÈJI ZASLONI */
+
+@media (min-width: 600px) {
+
+    .navigacija ul {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    main {
+        padding: var(--razmik-velik);
+    }
+}
+
+@media (min-width: 900px) {
+
+    .kartice {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .glava h1 {
+        font-size: 40px;
+    }
+}
