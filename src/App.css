@@ -1,184 +1,214 @@
-.counter {
-  font-size: 16px;
-  padding: 5px 10px;
-  border-radius: 5px;
-  color: var(--accent);
-  background: var(--accent-bg);
-  border: 2px solid transparent;
-  transition: border-color 0.3s;
-  margin-bottom: 24px;
-
-  &:hover {
-    border-color: var(--accent-border);
-  }
-  &:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
+:root {
+  --primarna-barva: #171717;
+  --sekundarna-barva: #292929;
+  --poudarjena-barva: #e63946;
+  --ozadje: #f2f2f2;
+  --bela: #ffffff;
+  --besedilo: #222222;
+  --razmik-majhen: 8px;
+  --razmik-srednji: 16px;
+  --razmik-velik: 24px;
+  --razmik-zelo-velik: 32px;
 }
 
-.hero {
-  position: relative;
-
-  .base,
-  .framework,
-  .vite {
-    inset-inline: 0;
-    margin: 0 auto;
-  }
-
-  .base {
-    width: 170px;
-    position: relative;
-    z-index: 0;
-  }
-
-  .framework,
-  .vite {
-    position: absolute;
-  }
-
-  .framework {
-    z-index: 1;
-    top: 34px;
-    height: 28px;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      scale(1.4);
-  }
-
-  .vite {
-    z-index: 0;
-    top: 107px;
-    height: 26px;
-    width: auto;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      scale(0.8);
-  }
+* {
+  box-sizing: border-box;
 }
 
-#center {
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--ozadje);
+  color: var(--besedilo);
+  line-height: 1.6;
+}
+
+.glava {
+  background-color: var(--primarna-barva);
+  color: var(--bela);
+  text-align: center;
+  padding: var(--razmik-zelo-velik) var(--razmik-srednji);
+}
+
+.glava h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+.podnaslov {
+  margin-top: var(--razmik-majhen);
+  color: #dddddd;
+}
+
+.navigacija {
+  background-color: var(--sekundarna-barva);
+  padding: var(--razmik-srednji);
+}
+
+.navigacija ul {
   display: flex;
   flex-direction: column;
-  gap: 25px;
-  place-content: center;
-  place-items: center;
-  flex-grow: 1;
-
-  @media (max-width: 1024px) {
-    padding: 32px 20px 24px;
-    gap: 18px;
-  }
-}
-
-#next-steps {
-  display: flex;
-  border-top: 1px solid var(--border);
-  text-align: left;
-
-  & > div {
-    flex: 1 1 0;
-    padding: 32px;
-    @media (max-width: 1024px) {
-      padding: 24px 20px;
-    }
-  }
-
-  .icon {
-    margin-bottom: 16px;
-    width: 22px;
-    height: 22px;
-  }
-
-  @media (max-width: 1024px) {
-    flex-direction: column;
-    text-align: center;
-  }
-}
-
-#docs {
-  border-right: 1px solid var(--border);
-
-  @media (max-width: 1024px) {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-  }
-}
-
-#next-steps ul {
+  align-items: center;
+  gap: var(--razmik-majhen);
   list-style: none;
   padding: 0;
-  display: flex;
-  gap: 8px;
-  margin: 32px 0 0;
-
-  .logo {
-    height: 18px;
-  }
-
-  a {
-    color: var(--text-h);
-    font-size: 16px;
-    border-radius: 6px;
-    background: var(--social-bg);
-    display: flex;
-    padding: 6px 12px;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    transition: box-shadow 0.3s;
-
-    &:hover {
-      box-shadow: var(--shadow);
-    }
-    .button-icon {
-      height: 18px;
-      width: 18px;
-    }
-  }
-
-  @media (max-width: 1024px) {
-    margin-top: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-
-    li {
-      flex: 1 1 calc(50% - 8px);
-    }
-
-    a {
-      width: 100%;
-      justify-content: center;
-      box-sizing: border-box;
-    }
-  }
+  margin: 0;
 }
 
-#spacer {
-  height: 88px;
-  border-top: 1px solid var(--border);
-  @media (max-width: 1024px) {
-    height: 48px;
-  }
+.navigacija button {
+  display: block;
+  color: var(--bela);
+  background: transparent;
+  border: none;
+  text-decoration: none;
+  padding: var(--razmik-majhen) var(--razmik-srednji);
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+  transition: background-color 0.2s;
 }
 
-.ticks {
-  position: relative;
+.navigacija button:hover,
+.navigacija button:focus-visible,
+.navigacija button.aktivna {
+  background-color: var(--poudarjena-barva);
+  color: var(--bela);
+}
+
+main {
   width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--razmik-srednji);
+}
 
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    top: -4.5px;
-    border: 5px solid transparent;
+.vsebina {
+  background-color: var(--bela);
+  padding: var(--razmik-velik);
+  margin-bottom: var(--razmik-velik);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  color: var(--poudarjena-barva);
+  margin-top: 0;
+  margin-bottom: var(--razmik-srednji);
+}
+
+h3 {
+  color: var(--primarna-barva);
+}
+
+p {
+  margin-bottom: var(--razmik-srednji);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  text-align: center;
+  color: #666666;
+  font-size: 14px;
+  margin-top: var(--razmik-majhen);
+}
+
+a {
+  color: #c82333;
+}
+
+a:hover {
+  color: var(--primarna-barva);
+}
+
+.gumb {
+  display: inline-block;
+  background-color: var(--poudarjena-barva);
+  color: var(--bela);
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 5px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.gumb:hover {
+  background-color: var(--primarna-barva);
+  color: var(--bela);
+}
+
+.kartice {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--razmik-velik);
+}
+
+.kartica {
+  background-color: #f7f7f7;
+  padding: var(--razmik-velik);
+  border-left: 4px solid var(--poudarjena-barva);
+  border-radius: 5px;
+}
+
+.noga {
+  background-color: var(--primarna-barva);
+  color: var(--bela);
+  text-align: center;
+  padding: var(--razmik-velik) var(--razmik-srednji);
+  margin-top: var(--razmik-zelo-velik);
+}
+
+.noga p {
+  margin: 0;
+}
+
+.noga a {
+  color: var(--bela);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--poudarjena-barva);
+  outline-offset: 3px;
+}
+
+@media (min-width: 600px) {
+  .navigacija ul {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
   }
 
-  &::before {
-    left: 0;
-    border-left-color: var(--border);
+  main {
+    padding: var(--razmik-velik);
   }
-  &::after {
-    right: 0;
-    border-right-color: var(--border);
+}
+
+@media (min-width: 900px) {
+  .kartice {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .glava h1 {
+    font-size: 40px;
   }
 }

@@ -1,21 +1,22 @@
-
 .pozdrav {
   text-align: center;
-  background-color: #ffffff;
+  background-color: var(--sekundarna-barva);
+  color: var(--bela);
   padding: 20px;
   margin-bottom: 24px;
   border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .pozdrav h2 {
-  margin-bottom: 5px;
+  color: var(--bela);
+  margin-bottom: 4px;
 }
 
 .pozdrav p {
-  font-size: 24px;
+  font-size: 22px;
   font-weight: bold;
   margin: 0;
+  letter-spacing: 2px;
 }
 
 .uvod {
@@ -61,8 +62,25 @@
   color: #ffffff;
 }
 
-.povezave a {
-  color: #ffffff;
+.povezave-gumbi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.povezave-gumbi button {
+  background-color: var(--poudarjena-barva);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.povezave-gumbi button:hover {
+  background-color: #ffffff;
+  color: var(--primarna-barva);
 }
 
 @media (min-width: 768px) {

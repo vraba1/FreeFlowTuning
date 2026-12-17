@@ -1,9 +1,7 @@
-
 function Footer() {
   return (
-    <footer className="footer">
-      <p>© 2026 FreeFlow Tuning</p>
-      <p>Vse pravice pridržane</p>
+    <footer className="noga">
+      <p>Freeflow Tuning | Dva prijatelja. Ena strast. Avtomobili.</p>
     </footer>
   );
 }
