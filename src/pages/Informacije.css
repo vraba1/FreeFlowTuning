@@ -1,0 +1,120 @@
+.tabela-pomik {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+.tabela-podrocij {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.tabela-podrocij caption {
+  font-weight: bold;
+  font-size: 18px;
+  padding: 12px;
+  color: #171717;
+}
+
+.tabela-podrocij th {
+  background-color: #171717;
+  color: #ffffff;
+  text-align: left;
+  padding: 14px;
+}
+
+.tabela-podrocij td {
+  padding: 14px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.tabela-podrocij tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.tabela-podrocij tbody tr:hover {
+  background-color: #ffe5e7;
+}
+
+.tabela-podrocij tbody th[scope="row"] {
+  background-color: #e63946;
+  color: #ffffff;
+  text-align: left;
+  padding: 14px;
+}
+
+.druzabna-omrezja {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 5px solid #e63946;
+}
+
+.kalkulator {
+  background-color: #f5f5f5;
+  padding: 24px;
+  border-radius: 8px;
+  border-left: 5px solid #e63946;
+}
+
+.polje {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.polje label {
+  font-weight: bold;
+}
+
+.polje input,
+.polje select,
+.polje textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #aaaaaa;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: #222222;
+}
+
+.kalkulator button {
+  background-color: #e63946;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 13px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.kalkulator button:hover {
+  background-color: #171717;
+}
+
+.besedilna-povezava {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #c82333;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.besedilna-povezava:hover {
+  color: #171717;
+}
+
+@media (min-width: 768px) {
+  .tabela-podrocij {
+    min-width: 100%;
+  }
+}
